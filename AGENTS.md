@@ -78,6 +78,8 @@ Scope: Root repository inventory and project-wide instructions.
 - [Documentation index](docs/README.md)
 - [Personal homepage](index.html)
 - [Olav Ullaland memorial page](olav-ullaland/index.html)
+- [Production and local preview](README.md)
+- `deploy/`: static publication command and dedicated Caddy configuration.
 
 ## Website
 
