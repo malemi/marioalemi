@@ -2,6 +2,12 @@
 
 Historical context in reverse chronological order. This archive is cold storage for historical questions and is not part of startup orientation.
 
+## 2026-12-30 — Homepage before public deployment
+
+The plain HTML personal homepage contains Mario's biography, profile links, and four project sections: The evolution of complexity, PA2S, Investing, and 124. PA2S includes the agents' description and a note on their exchange. Investing links to capital.marioalemi.com. The 124 cold brew coffee section links to drink124.com and an Olav Ullaland memorial page showing a local PNG and caption. The CNA podcast link points to the publisher's episode page. The portrait is served from the repository. Google Scholar links to a publication search for Mario Alemi.
+
+- Publish the site on marioalemi.com and www.marioalemi.com using the existing Caddy host and Route 53, and publish the source as an open-source GitHub repository (op-8e275fb394, op-83f19a9d60, op-26424a127c).
+
 ## 2026-12-30 — Three-project homepage
 
 The plain HTML personal homepage contains Mario's biography, profile links, and three project sections: The evolution of complexity, PA2S, and Investing. PA2S includes the agents' description and a note on their exchange. The Investing section links to capital.marioalemi.com. The CNA podcast link points to the publisher's episode page. The portrait is served from the repository. Google Scholar links to a publication search for Mario Alemi.
