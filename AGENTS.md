@@ -80,6 +80,7 @@ Scope: Root repository inventory and project-wide instructions.
 - [Olav Ullaland memorial page](olav-ullaland/index.html)
 - [Production and local preview](README.md)
 - `deploy/`: static publication command and dedicated Caddy configuration.
+- `audio/`: local CNA podcast MP3, excluded from Git; see [production guide](README.md).
 
 ## Website
 

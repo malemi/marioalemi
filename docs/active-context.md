@@ -11,9 +11,9 @@ Scope: Current repository state and open work.
 
 ## State now
 
-The plain HTML personal homepage contains Mario's biography, profile links, and four project sections: The evolution of complexity, PA2S, Investing, and 124. PA2S includes the agents' description and a note on their exchange. Investing links to capital.marioalemi.com. The 124 cold brew coffee section links to drink124.com and an Olav Ullaland memorial page showing a local PNG and caption. The CNA podcast link points to the publisher's episode page. Google Scholar links to a publication search for Mario Alemi.
+The plain HTML personal homepage contains Mario's biography, profile links, and four project sections: The evolution of complexity, PA2S, Investing, and 124. PA2S includes the agents' description and a note on their exchange. Investing links to capital.marioalemi.com. The 124 cold brew coffee section links to drink124.com and an Olav Ullaland memorial page showing a local PNG and caption. The CNA podcast section links to the publisher's episode page and a locally served MP3 of the episode. Google Scholar links to a publication search for Mario Alemi.
 
-The website is publicly available on https://marioalemi.com and https://www.marioalemi.com over trusted HTTPS. The existing Caddy host serves an isolated release of the two HTML pages and two images. Route 53 contains the two A records. The public source repository is https://github.com/malemi/marioalemi with MIT-licensed code. [Production instructions](../README.md) describe updates and rollback.
+The website is publicly available on https://marioalemi.com and https://www.marioalemi.com over trusted HTTPS. The existing Caddy host serves an isolated release of the two HTML pages, two images, and the podcast MP3. The audio source is a local asset excluded from Git. Route 53 contains the two A records. The public source repository is https://github.com/malemi/marioalemi with MIT-licensed code. [Production instructions](../README.md) describe updates and rollback.
 
 ## Unresolved
 
