@@ -11,13 +11,12 @@ Scope: Current repository state and open work.
 
 ## State now
 
-The plain HTML personal homepage contains Mario's biography, profile links, and project sections for the book and PA2S. The CNA podcast link points to the publisher's episode page. The portrait is served from the repository.
+The plain HTML personal homepage contains Mario's biography, profile links, and three project sections: The evolution of complexity, PA2S, and Investing. PA2S includes the agents' description and a note on their exchange. The Investing section links to capital.marioalemi.com. The CNA podcast link points to the publisher's episode page. The portrait is served from the repository. Google Scholar links to a publication search for Mario Alemi.
 
 ## Unresolved
 
-- PA2S description awaits the author's text.
-- Google Scholar links to an author search until a direct profile URL is available.
+- A direct Google Scholar profile URL has not been verified.
 
 ## Next
 
-- Add the PA2S description and direct Google Scholar profile URL when available.
+- Update the Scholar link if a direct profile URL becomes available.
