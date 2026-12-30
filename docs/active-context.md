@@ -19,4 +19,5 @@ The plain HTML personal homepage contains Mario's biography, profile links, and 
 
 ## Next
 
+- Publish the site on marioalemi.com and www.marioalemi.com using the existing Caddy host and Route 53, and publish the source as an open-source GitHub repository (op-8e275fb394, op-83f19a9d60, op-26424a127c).
 - Update the Scholar link if a direct profile URL becomes available.
