@@ -1,0 +1,5 @@
+marioalemi.com, www.marioalemi.com {
+	root * /srv/marioalemi/site
+	encode zstd gzip
+	file_server
+}
