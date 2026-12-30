@@ -77,6 +77,7 @@ Scope: Root repository inventory and project-wide instructions.
 
 - [Documentation index](docs/README.md)
 - [Personal homepage](index.html)
+- [Olav Ullaland memorial page](olav-ullaland/index.html)
 
 ## Website
 
